@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pitch Memory Game 🎵</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-card">
+        <!-- Header -->
+        <header class="app-header">
+            <span class="badge">kikisaja No. 163</span>
+            <h1>🎵 PITCH MEMORY GAME</h1>
+            <p>Dengarkan nadanya, lalu tebak apakah nada berikutnya lebih tinggi atau rendah!</p>
+        </header>
+
+        <!-- Papan Skor & Level -->
+        <div class="score-board">
+            <div class="score-item">
+                <span>Skor:</span>
+                <strong id="val-score">0</strong>
+            </div>
+            <div class="score-item">
+                <span>Streak Beruntun:</span>
+                <strong id="val-streak">0 🔥</strong>
+            </div>
+        </div>
+
+        <!-- Tombol Putar Nada Aktif -->
+        <div class="sound-arena">
+            <button type="button" id="btn-play-sound" class="btn-play-sound">🔊 PUTAR NADA</button>
+            <span id="game-status" class="game-status">Klik putar nada untuk mulai!</span>
+        </div>
+
+        <!-- Tombol Pilihan Tebakan -->
+        <div class="guess-grid">
+            <button type="button" id="btn-higher" class="btn-guess higher" disabled>📈 LEBIH TINGGI</button>
+            <button type="button" id="btn-lower" class="btn-guess lower" disabled>📉 LEBIH RENDAH</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
